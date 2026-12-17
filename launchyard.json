@@ -1,0 +1,84 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Gilded Diary",
+    "slug": "gilded-diary",
+    "genre": "workflow",
+    "seed": 888459337,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "note_vault",
+        "name": "Note Vault",
+        "desc": "Tagged quick-capture notes"
+      },
+      "query": {
+        "slot": "query",
+        "id": "fuzzy_search",
+        "name": "Substring Search",
+        "desc": "Case-insensitive keyword lookup"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "markdown_store",
+        "name": "Markdown Ledger",
+        "desc": "Plain-text Markdown table file",
+        "extra": {
+          "file": "items.md"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "mono",
+        "name": "Monospace",
+        "desc": "Everything in a typewriter face",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "pad": "14px",
+          "radius": "4px",
+          "weight": "500"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "plum_focus",
+        "name": "Plum Focus",
+        "desc": "Orchid on dark plum",
+        "extra": {
+          "accent": "#E879F9",
+          "bg": "#1E1030",
+          "danger": "#FDBA74",
+          "text": "#F5E1FA"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -17,
+      "list_limit": 59,
+      "tag_max": 12,
+      "title_max": 111,
+      "tone_shift": 1
+    },
+    "description": "Gilded Diary is a workflow helper built in Rust that keeps a list of Note Vault in a Markdown Ledger file and finds them with Substring Search. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "90e5c29c19e14442bc708c8c475f0063da6efc62c2d9ddec1814cb811e27ad32",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    ".gitignore",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
